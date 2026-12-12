@@ -16,7 +16,7 @@ gpu=1
 devices=1
 
 patch_thres=1
-pred_len=288
+pred_len=384
 
 echo "=============================================="
 echo "Running Seed: $seed | patch_size: $patch_size"

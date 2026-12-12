@@ -17,7 +17,7 @@ anorm_thre=0.9
 patch_thres=1
 gpu=0
 devices=0
-pred_len=288
+pred_len=384
 
 echo "================================================================"
 echo "Running Seed: $seed | Mask: $mask | "
